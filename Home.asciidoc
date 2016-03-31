@@ -1,0 +1,32 @@
+Welcome to the Hello-World wiki!
+
+This is the beginning of new World of Raspberry Pi  3  
+     N-Scale T-TRAK Model Railroading. (MRR)
+
+The Project  goals:
+
+Phase I Intial Stand Alone Programming Track
+     1)  Acquire Raspberry PI 3                                   Done  28 March 2016
+     2)  Install Raspbian OS                                      Done  30 March 2016
+     3)  Update  Raspbian                                         Done  30 March 2016
+     4)  Download & Install Java Model Railroad Interface (JMRI)  Done  31 March 2016
+     5)  Digitrax PR 3 Computer / MRR Interface                   Done Previous Project on MS-Windows
+         A)  Stand alone Programming Track 
+     6)  Starting JMRI                                            In progress
+     7)  N Scale Engine Decoder Programming Track 
+  
+Phase II Operations using JMRI / PR 3
+      A)  Console Throttle on Oval Test / Demo Layout   
+
+Phase II WiFi Networking Sub-projects
+      A)  Using Existing WiFi Verizon Home and Hotspots
+          1) Engine Driver software using Android Smartphone 
+          2) Engine Driver software using Android Tablet
+
+
+Phase III  Private  WiFi Cloud Network Operations
+          
+                                
+
+   
+ 
